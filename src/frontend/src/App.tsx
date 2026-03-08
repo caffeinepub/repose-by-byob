@@ -977,8 +977,6 @@ function ContactSection({
 // ── Footer ─────────────────────────────────────────────────────────────────
 function Footer({ tagline }: { tagline: string }) {
   const year = new Date().getFullYear();
-  const hostname =
-    typeof window !== "undefined" ? window.location.hostname : "";
 
   const links = [
     { href: "#about", label: "About" },
@@ -1054,18 +1052,8 @@ function Footer({ tagline }: { tagline: string }) {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-foreground/35 font-sans">
           <p>© {year} REPOSE by BYOB. All rights reserved.</p>
           <p>
-            Built with <span style={{ color: "oklch(var(--gold))" }}>♥</span>{" "}
-            using{" "}
-            <a
-              href={`https://caffeine.ai?utm_source=caffeine-footer&utm_medium=referral&utm_content=${encodeURIComponent(
-                hostname,
-              )}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-gold/70 transition-colors underline underline-offset-2"
-            >
-              caffeine.ai
-            </a>
+            Made by{" "}
+            <span style={{ color: "oklch(var(--gold))" }}>HARSH YADAV</span>
           </p>
         </div>
       </div>
